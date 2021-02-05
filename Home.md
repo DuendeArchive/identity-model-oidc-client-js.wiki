@@ -100,8 +100,6 @@ The `UserManager` will raise various events about the user's session:
 * userSignedIn [1.9.0]: Raised when the user is signed in.
 * userSignedOut [1.1.0]: Raised when the user's sign-in status at the OP has changed.
 * userSessionChanged: Raised when the user session changed (when `monitorSession` is set)
-* accessTokenExpiring: Raised prior to the access token expiring.
-* accessTokenExpired: Raised after the access token has expired.
 
 To register for the events, there is an `events` property on the `UserManager` with `addXxx` and `removeXxx` APIs to add/remove callbacks for the events. An example:
 
