@@ -33,6 +33,7 @@ The `authority` URL setting is used to make HTTP requests to discover more infor
    * end_session_endpoint
    * jwks_uri
 * signingKeys (which is the `keys` property of the `jwks_uri` endpoint) 
+* metadataSeed can be used to seed or add additional values to the results of the discovery request.
 
 #### Optional Authorization Request Settings
 * prompt
